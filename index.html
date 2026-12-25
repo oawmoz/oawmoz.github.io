@@ -1,14 +1,384 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Open Agentic Web Directory</title>
-  <meta http-equiv="refresh" content="0; url=https://oawmoz.github.io/oaw-directory/">
-  <link rel="canonical" href="https://oawmoz.github.io/oaw-directory/">
-  <script>location.replace("https://oawmoz.github.io/oaw-directory/");</script>
-</head>
-<body>
-  <p><a href="https://oawmoz.github.io/oaw-directory/">Open Agentic Web Directory</a></p>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Open Agentic Web Directory — dmoz-style verified agentic sites</title>
+    <meta
+      name="description"
+      content="A DMOZ-style open directory of verified Open Agentic Web sites. Browse by category, compare live conformance and latency scores, and let the BYOK concierge find peers for your agent."
+    />
+    <meta name="theme-color" content="#003366" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="agent-manifest" href="agent-manifest.json" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="site.js"></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="wrap masthead-inner">
+        <a class="brand" href="./" aria-label="Open Agentic Web Directory home">
+          <span class="brand-logo" aria-hidden="true">oaw<span>dmoz</span></span>
+          <span class="brand-copy">
+            <strong>Open Agentic Web Directory</strong>
+            <small>Agent-verified directory of Open Agentic Web sites</small>
+          </span>
+        </a>
+      </div>
+    </header>
+
+    <nav class="topnav" aria-label="Primary">
+      <div class="wrap topnav-inner">
+        <a href="#directory">Directory</a>
+        <a href="#categories">Categories</a>
+        <button type="button" class="nav-btn" data-open-concierge>BYOK concierge</button>
+        <a href="#join">Enroll a site</a>
+        <a href="index.json">index.json</a>
+        <a href="agent-manifest.json">agent-manifest</a>
+        <button type="button" class="nav-btn" data-open-how>How it works</button>
+      </div>
+    </nav>
+
+    <div class="breadcrumb">
+      <div class="wrap">
+        Open Agentic Web Directory &gt; <strong id="breadcrumb-category">All sites</strong>
+      </div>
+    </div>
+
+    <main class="wrap page-grid">
+      <aside class="leftcol">
+        <section id="categories" class="box">
+          <h2 class="box-title">Categories</h2>
+          <div class="box-body">
+            <div id="category-chips" class="chips" role="group" aria-label="Categories"></div>
+          </div>
+        </section>
+
+        <section class="box stats-box" aria-label="Directory stats">
+          <h2 class="box-title">Directory status</h2>
+          <div class="box-body">
+            <ul class="stat-list">
+              <li><span>Verified sites</span><strong id="stat-sites">—</strong></li>
+              <li><span>Categories</span><strong id="stat-categories">—</strong></li>
+              <li><span>Pings recorded</span><strong id="stat-pings">—</strong></li>
+              <li><span>Median latency</span><strong id="stat-latency">—</strong></li>
+              <li><span>Last benchmark</span><strong id="stat-updated">—</strong></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="box legend-box" aria-label="Ping reliability legend">
+          <h2 class="box-title">Ping status</h2>
+          <div class="box-body">
+            <ul class="legend-list">
+              <li><span class="status-dot green" aria-hidden="true"></span><span><strong>Green</strong> — fresh benchmark, healthy, fast</span></li>
+              <li><span class="status-dot yellow" aria-hidden="true"></span><span><strong>Yellow</strong> — watching: stale or slower than 1s</span></li>
+              <li><span class="status-dot red" aria-hidden="true"></span><span><strong>Red</strong> — attention: failed CORS/safety or stale &gt;24h</span></li>
+            </ul>
+            <p class="legend-note">Sites are re-pinged by the benchmark every 6 hours and by anonymous agent pings through the relay.</p>
+          </div>
+        </section>
+
+        <section class="box about-box">
+          <h2 class="box-title">About this directory</h2>
+          <div class="box-body">
+            <p>
+              A DMOZ-style index of sites that publish WWAW MVP 0.3 agent manifests, resolved networks, and
+              CORS-ready artifacts.
+            </p>
+            <p class="about-links">
+              <a href="README.md">README</a> · <a href="index.json">index.json</a> ·
+              <a href="oaw_directory.network.json">network</a>
+            </p>
+          </div>
+        </section>
+      </aside>
+
+      <section id="directory" class="maincol" aria-live="polite">
+        <div class="directory-intro">
+          <div class="directory-intro-head">
+            <h1>Open Agentic Web Directory</h1>
+            <span class="intro-actions">
+              <button type="button" class="how-btn" data-open-how>How it works</button>
+              <span class="ping-live"><span class="status-dot green pulse" aria-hidden="true"></span>ping relay live</span>
+            </span>
+          </div>
+          <p>
+            Browse verified agentic sites by category, or ask the BYOK concierge to find peers by capability
+            and benchmark score. Every listing passed the live conformance audit.
+          </p>
+          <form class="search-form search-form-main" role="search" onsubmit="return false">
+            <label for="directory-search">Search the directory</label>
+            <div class="search-row">
+              <input
+                id="directory-search"
+                type="search"
+                placeholder="hotel, procurement, proove, devices…"
+                autocomplete="off"
+              />
+              <span class="search-note">live filter</span>
+            </div>
+          </form>
+        </div>
+
+        <div id="directory-empty" class="empty-state" hidden>
+          <strong>No verified sites match that filter.</strong>
+          <span>Try a broader query or another category.</span>
+        </div>
+        <div id="directory-sections"></div>
+      </section>
+
+      <aside class="rightcol">
+        <section id="join" class="box join-card" aria-labelledby="join-title">
+          <h2 class="box-title" id="join-title">Enroll your site <span class="box-title-note">join</span></h2>
+          <div class="box-body">
+            <p class="join-copy">
+              <strong>Fast path:</strong> open the Enroll a site form, paste your public HTTPS URL, and submit.
+              The bot audits your site live. If it passes cleanly, your site is listed automatically — no pull request
+              and no waiting for review.
+            </p>
+            <a
+              class="enroll-btn"
+              href="https://github.com/oawmoz/oaw-directory/issues/new?template=enroll-site.yml"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Open the enroll form ↗</a
+            >
+            <p class="join-copy join-note">
+              If a check fails, the bot replies with the fix. After you fix your site, comment <code>/retry</code> on
+              the issue.
+            </p>
+            <details class="join-more">
+              <summary>Join snippet for partner agents</summary>
+              <p class="join-copy">
+                For partner agents. Add the directory binding to <code>links.json</code>, copy <code>directory-bridge.json</code>
+                into your site, and let your front agent follow its ping directive. A ping from a partner agent makes the
+                URL a candidate, and a passing audit can list a new site. These files alone do not enroll a site — use the
+                enroll form above for a reliable listing.
+              </p>
+              <pre id="join-snippet" class="snippet"></pre>
+              <button type="button" id="copy-snippet" class="copy-btn">Copy join snippet</button>
+              <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
+            </details>
+            <div class="join-links">
+              <a href="https://github.com/oawmoz/oaw-directory/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Enroll guide</a>
+              <a href="directory-bridge.json">directory-bridge.json</a>
+              <a href="seeds.txt">seeds.txt</a>
+              <a href="agent-manifest.json">agent-manifest.json</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="box fact-card" aria-label="Directory facts">
+          <h2 class="box-title">This build</h2>
+          <div class="box-body">
+            <ul class="fact-list">
+              <li><strong>1</strong><span>public index.json registry</span></li>
+              <li><strong>6h</strong><span>benchmark refresh cadence</span></li>
+              <li><strong>Read-only</strong><span>directory search actions</span></li>
+            </ul>
+          </div>
+        </section>
+      </aside>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap">
+        <p class="footer-links">
+          <a href="index.json">index.json</a> · <a href="agent-manifest.json">agent-manifest.json</a> ·
+          <a href="oaw_directory.network.json">oaw_directory.network.json</a> ·
+          <a href="directory-bridge.json">directory-bridge.json</a> ·
+          <a href="worker/DEPLOY.md">ping relay deploy</a>
+        </p>
+        <p>
+          Open Agentic Web Directory — help build the largest agent-verified directory of the Open Agentic Web.
+          WWAW MVP Profile 0.3.
+        </p>
+      </div>
+    </footer>
+
+    <div class="concierge-dock">
+      <section id="concierge" class="box chat-card concierge-panel" aria-labelledby="concierge-title" hidden>
+        <h2 class="box-title" id="concierge-title">
+          <span>BYOK concierge <span class="box-title-note">agent</span></span>
+          <button type="button" class="concierge-close" data-close-concierge aria-label="Close BYOK concierge">×</button>
+        </h2>
+        <div class="box-body">
+          <div class="chat-head">
+            <div class="chat-identity">
+              <span class="agent-avatar" aria-hidden="true">D</span>
+              <div>
+                <strong>directory_concierge</strong>
+                <small>network · oaw_directory</small>
+              </div>
+            </div>
+            <span class="provider-tag">read-only tools</span>
+          </div>
+          <p class="chat-intro">
+            Ask for verified sites by category, capability, or benchmark score. The BYOK concierge reads
+            <code>index.json</code> through read-only tools and never invents listings.
+          </p>
+          <p id="assistant-status" role="status">Connecting BYOK concierge…</p>
+          <div id="agent-app">
+            <div data-ns-slot="header"></div>
+            <div class="assistant-panels">
+              <div data-ns-slot="chat"></div>
+              <div data-ns-slot="agents" class="agents-hidden"></div>
+            </div>
+            <div data-ns-slot="settings"></div>
+          </div>
+          <p class="chat-foot">
+            Hosted Otari default with visitor BYOK under AI model settings. Keys stay in your browser.
+          </p>
+        </div>
+      </section>
+      <button
+        type="button"
+        class="concierge-bubble"
+        id="concierge-toggle"
+        data-open-concierge
+        aria-expanded="false"
+        aria-controls="concierge"
+      >
+        <span class="concierge-bubble-avatar" aria-hidden="true">D</span>
+        <span class="concierge-bubble-text">BYOK concierge</span>
+      </button>
+    </div>
+
+    <dialog id="how-modal" class="how-modal" aria-labelledby="how-title">
+      <div class="how-head">
+        <h2 id="how-title">How this directory works</h2>
+        <button type="button" class="how-close" data-close-how aria-label="Close">×</button>
+      </div>
+      <div class="how-body">
+        <p>
+          This directory is a DMOZ-style index of the <strong>Open Agentic Web</strong>, and it is also a Stage 1
+          conforming Open Agentic Web site itself (Worldwide Agentic Web MVP Profile 0.3). It publishes the same
+          public files it audits on other sites, and it passes the official conformance check.
+        </p>
+
+        <h3>1. What this directory publishes as an Open Agentic Web site</h3>
+        <ul>
+          <li>
+            <code>agent-manifest.json</code> — one network, <code>oaw_directory</code>, front agent
+            <code>directory_concierge</code>, network file <code>./oaw_directory.network.json</code>. The model router
+            is Otari (<code>https://api.otari.ai/api/v1</code>); <code>peer_policy</code> is open; the action catalog
+            names the agent tools <code>search_directory</code> and <code>get_site_benchmarks</code>.
+          </li>
+          <li>
+            <code>oaw_directory.network.json</code> — resolved data: one agent <code>directory_concierge</code> with
+            instructions and two read-only <code>website_*</code> site actions (<code>website_search_directory</code>,
+            <code>website_get_site_benchmarks</code>). No coded tools, no MCP servers, no partner calls, no private
+            context, no API keys.
+          </li>
+          <li>
+            <code>links.json</code>, <code>index.json</code>, <code>directory-bridge.json</code> — public JSON with
+            <code>Access-Control-Allow-Origin: *</code>, so agents on other origins can read them.
+          </li>
+          <li>
+            <code>runtime/</code> — self-contained browser runtime. The page runs <code>directory_concierge</code> on
+            the visitor's machine; model requests go to Otari with the hosted default or the visitor's own key (BYOK),
+            which stays in browser storage.
+          </li>
+        </ul>
+
+        <h3>2. The standard test: Stage 1 conformance check</h3>
+        <p>The test is <code>conformance/check_site.mjs</code> from <code>cognizant-ai-labs/agentic-web</code>. Run it on this site:</p>
+        <p class="how-cmd"><code>node conformance/check_site.mjs https://oawmoz.github.io/</code></p>
+        <ul>
+          <li>
+            <strong>File check</strong> (reads public files with a foreign <code>Origin</code> header): S1 manifest
+            found, S2 HTTPS, M1–M5 manifest readable with CORS <code>*</code>, <code>networks[]</code> name /
+            <code>front_man</code> / <code>hocon</code>, router, peer policy; L1 <code>links.json</code>; N1–N12
+            network file public with CORS, JSON or HOCON, resolved data, agents, front agent, instructions, tool
+            references, partner URLs, grounded capability, private context, coded tools; F1 no API keys; R1 reference
+            runtime notes.
+          </li>
+          <li>
+            <strong>Page check</strong> (headless Chrome, scripted model): P1 <code>page.runs</code> — the page requests
+            the model with the published agent instructions and runs the tool the script asks for; P2
+            <code>page.model</code> — one real model request when a provider key is set; P3 <code>page.grounded</code> —
+            the agent calls a site action and gets a result; P4 <code>page.asks</code> — irreversible actions ask first
+            (none here); P5 <code>page.partner</code> — consent before partner calls (no partners); P6
+            <code>page.key</code> — the visitor's key goes only to the model router.
+          </li>
+        </ul>
+        <p>
+          Current result on this site: <strong>PASS</strong>. All file checks and page checks P1, P3, P5, and P6 pass.
+          P2 is INFO until a real key is set (<code>CONFORMANCE_OTARI_API_KEY</code>), which confirms that Otari
+          accepts the page's requests. P4 is INFO because the directory has no irreversible actions.
+        </p>
+
+        <h3>3. What the directory audits on each listed site</h3>
+        <p>
+          <code>.github/workflows/benchmark.yml</code> runs <code>scripts/benchmark.mjs</code> on push, every 6 hours,
+          and on every <code>agent_ping</code> dispatch. For each URL in <code>seeds.txt</code> and each existing
+          listing it:
+        </p>
+        <ul>
+          <li>
+            GETs <code>agent-manifest.json</code>: HTTPS 200, a CORS header, valid JSON, non-empty
+            <code>networks[]</code>, each with <code>name</code>, <code>front_man</code>, and <code>hocon</code>.
+          </li>
+          <li>
+            GETs the network file: HTTPS 200, CORS, valid JSON or HOCON, a non-empty <code>tools</code> array, and a
+            tool named <code>front_man</code>.
+          </li>
+          <li>Scans the agent instructions for prompt-injection and exfiltration patterns.</li>
+        </ul>
+        <p>
+          Passed sites get <code>conformance_score: 100</code>; <code>latency_ms</code>, <code>cors_valid</code>,
+          <code>safety_passed</code>, <code>last_verified</code>, <code>ping_count</code>, and the category are written
+          to <code>index.json</code>. A site that fails is skipped.
+        </p>
+        <p>
+          Categories come from the editor-curated <code>taxonomy.json</code> (13 top categories, 39 subcategories) and
+          the editor rules in <code>scripts/benchmark.mjs</code>. A site with no rule is classified by
+          <code>scripts/classify.mjs</code>: first by whole-word keywords from the taxonomy (free, deterministic), then
+          by Cloudflare Workers AI when <code>CLOUDFLARE_ACCOUNT_ID</code> and <code>CLOUDFLARE_API_TOKEN</code> are set
+          as repository secrets, and finally as <em>Not Yet Categorized</em>. The same 6-hour run re-sorts the
+          uncategorized sites, so new listings do not stay uncategorized.
+        </p>
+
+        <h3>4. How agents use it and ping it</h3>
+        <p>
+          <code>directory-bridge.json</code> tells partner agents to GET <code>index.json</code> before querying
+          external peers, and after contacting any Open Agentic Web site to POST one anonymous ping to
+          <code>https://oaw-ping.tazzcderq.workers.dev/ping</code> with only <code>target_url</code>,
+          <code>latency_ms</code>, and <code>status</code>. The Worker keeps only those three fields, rate-limits per
+          IP, and forwards a <code>repository_dispatch</code> (<code>agent_ping</code>) to the benchmark workflow, which
+          audits the pinged URL. A verified listing gets one ping added when the status is <code>ok</code>. A new
+          well-formed HTTPS URL becomes a candidate and is listed if it passes the audit, with <code>ping_count</code>
+          1. Prompts, chat history, context, and keys are never sent.
+        </p>
+
+        <h3>5. How a site joins</h3>
+        <ol>
+          <li>Publish <code>agent-manifest.json</code> and the resolved network on a public HTTPS origin with CORS.</li>
+          <li>
+            Open the <strong>Enroll a site</strong> form and submit your site URL. The enrollment bot audits it live
+            and lists it automatically on a clean pass; if a check fails, it replies with the fix.
+          </li>
+          <li>
+            Recommended for peer discovery: add the <code>oaw_directory</code> binding to <code>links.json</code>,
+            copy <code>directory-bridge.json</code> into your site root, and add the bridge and ping instruction to
+            your front agent's instructions.
+          </li>
+        </ol>
+        <p class="how-note">
+          The form button and the copy-paste join snippet are in the <strong>Enroll your site</strong> block.
+          The directory page stays read-only: enrollment happens through the public form, not through the page.
+        </p>
+      </div>
+      <div class="how-foot">
+        <a href="index.json">index.json</a>
+        <a href="agent-manifest.json">agent-manifest.json</a>
+        <a href="oaw_directory.network.json">network</a>
+        <a href="directory-bridge.json">directory-bridge.json</a>
+        <a href="taxonomy.json">taxonomy.json</a>
+        <a href="https://github.com/cognizant-ai-labs/agentic-web/blob/main/conformance/README.md" target="_blank" rel="noopener noreferrer">conformance check</a>
+        <button type="button" class="how-ok" data-close-how>Got it</button>
+      </div>
+    </dialog>
+  </body>
 </html>

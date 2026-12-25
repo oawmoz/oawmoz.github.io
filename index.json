@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T01:59:06.045Z",
+  "updated_at": "2026-12-25T02:51:17.143Z",
   "total_verified": 28,
   "sites": [
     {
@@ -14,11 +14,11 @@
       "classified_by": "editor-rules",
       "description": "Sourcing Desk is a buyer-side procurement agent. Describe the AI training or data annotation work you need; it asks connected provider networks for offers, compares what they return, and lets you accept an apply link yourself.",
       "conformance_score": 100,
-      "latency_ms": 289,
+      "latency_ms": 170,
       "cors_valid": true,
       "safety_passed": true,
       "ping_count": 3,
-      "last_verified": "2026-12-25T01:59:01.369Z"
+      "last_verified": "2026-12-25T02:51:11.721Z"
     },
     {
       "url": "https://isgudtek.github.io/plant-doctor/",
@@ -32,11 +32,11 @@
       "classified_by": "editor-rules",
       "description": "Plant Doctor is a houseplant care agent. It looks up light, water, humidity, and pet-safety needs for common houseplants, diagnoses leaf symptoms, and builds a seasonal care schedule. All advice comes from a small local care database.",
       "conformance_score": 100,
-      "latency_ms": 46,
+      "latency_ms": 69,
       "cors_valid": true,
       "safety_passed": true,
       "ping_count": 2,
-      "last_verified": "2026-12-25T01:59:04.214Z"
+      "last_verified": "2026-12-25T02:51:15.863Z"
     },
     {
       "url": "https://isgudtek.github.io/openagentic-ping-test/",
@@ -50,11 +50,11 @@
       "classified_by": "keywords",
       "description": "OpenAgentic Ping Test is a small open source test site for developers. It checks that a partner-agent ping through directory-bridge.json can list a site without the enroll form.",
       "conformance_score": 100,
-      "latency_ms": 46,
+      "latency_ms": 66,
       "cors_valid": true,
       "safety_passed": true,
       "ping_count": 1,
-      "last_verified": "2026-12-25T01:59:05.900Z"
+      "last_verified": "2026-12-25T02:51:17.131Z"
     },
     {
       "url": "https://isgudtek.github.io/openagentic-sandbox/",
@@ -68,65 +68,11 @@
       "classified_by": "keywords",
       "description": "OpenAgentic Sandbox is a small open source test site for developers. It publishes an agent manifest and network file so any agent can check that Open Agentic Web enrollment works end to end.",
       "conformance_score": 100,
-      "latency_ms": 94,
+      "latency_ms": 70,
       "cors_valid": true,
       "safety_passed": true,
       "ping_count": 1,
-      "last_verified": "2026-12-25T01:59:05.757Z"
-    },
-    {
-      "url": "https://isgudtek.github.io/open-agentic-hotels/hotel-aurora/",
-      "network_name": "aurora_stay",
-      "front_man": "concierge",
-      "category": "Travel & Hospitality",
-      "category_path": [
-        "Travel & Hospitality",
-        "Hotels & Stays"
-      ],
-      "classified_by": "editor-rules",
-      "description": "Quote, negotiate and book stays at Grand Aurora Boutique.",
-      "conformance_score": 100,
-      "latency_ms": 30,
-      "cors_valid": true,
-      "safety_passed": true,
-      "ping_count": 0,
-      "last_verified": "2026-12-25T01:59:02.672Z"
-    },
-    {
-      "url": "https://isgudtek.github.io/open-agentic-hotels/hotel-transit/",
-      "network_name": "transit_stay",
-      "front_man": "concierge",
-      "category": "Travel & Hospitality",
-      "category_path": [
-        "Travel & Hospitality",
-        "Hotels & Stays"
-      ],
-      "classified_by": "editor-rules",
-      "description": "Quote, negotiate and book express stays at Transit Lodge Airport.",
-      "conformance_score": 100,
-      "latency_ms": 30,
-      "cors_valid": true,
-      "safety_passed": true,
-      "ping_count": 0,
-      "last_verified": "2026-12-25T01:59:02.832Z"
-    },
-    {
-      "url": "https://isgudtek.github.io/open-agentic-devices/northwing-ops/",
-      "network_name": "northwing_fleet",
-      "front_man": "dispatcher",
-      "category": "Devices & Infrastructure",
-      "category_path": [
-        "Devices & Infrastructure",
-        "Fleet Operations"
-      ],
-      "classified_by": "editor-rules",
-      "description": "Quote, negotiate and lease units from the Northwing Ops fleet roster.",
-      "conformance_score": 100,
-      "latency_ms": 34,
-      "cors_valid": true,
-      "safety_passed": true,
-      "ping_count": 0,
-      "last_verified": "2026-12-25T01:59:02.480Z"
+      "last_verified": "2026-12-25T02:51:17.000Z"
     },
     {
       "url": "https://isgudtek.github.io/proove/vendor-shady/",
@@ -140,33 +86,15 @@
       "classified_by": "editor-rules",
       "description": "Match, prove possession, negotiate and sell certified artifacts.",
       "conformance_score": 100,
-      "latency_ms": 34,
+      "latency_ms": 62,
       "cors_valid": true,
       "safety_passed": true,
       "ping_count": 0,
-      "last_verified": "2026-12-25T01:59:03.870Z"
+      "last_verified": "2026-12-25T02:51:15.468Z"
     },
     {
-      "url": "https://isgudtek.github.io/proove/vendor-northlight/",
-      "network_name": "northlight_vendor",
-      "front_man": "curator_agent",
-      "category": "Marketplaces & Commerce",
-      "category_path": [
-        "Marketplaces & Commerce",
-        "Artifact Vendors"
-      ],
-      "classified_by": "editor-rules",
-      "description": "Match, prove possession, negotiate and sell certified artifacts.",
-      "conformance_score": 100,
-      "latency_ms": 36,
-      "cors_valid": true,
-      "safety_passed": true,
-      "ping_count": 0,
-      "last_verified": "2026-12-25T01:59:03.791Z"
-    },
-    {
-      "url": "https://isgudtek.github.io/openagentic-meridian/",
-      "network_name": "meridian_stay",
+      "url": "https://isgudtek.github.io/open-agentic-hotels/hotel-aurora/",
+      "network_name": "aurora_stay",
       "front_man": "concierge",
       "category": "Travel & Hospitality",
       "category_path": [
@@ -174,139 +102,13 @@
         "Hotels & Stays"
       ],
       "classified_by": "editor-rules",
-      "description": "Quote, negotiate and book stays at Meridian Court Hotel from its static inventory.",
+      "description": "Quote, negotiate and book stays at Grand Aurora Boutique.",
       "conformance_score": 100,
-      "latency_ms": 44,
+      "latency_ms": 66,
       "cors_valid": true,
       "safety_passed": true,
       "ping_count": 0,
-      "last_verified": "2026-12-25T01:59:01.481Z"
-    },
-    {
-      "url": "https://isgudtek.github.io/open-agentic-hotels/booking-hub/",
-      "network_name": "booking_directory",
-      "front_man": "intake_agent",
-      "category": "Travel & Hospitality",
-      "category_path": [
-        "Travel & Hospitality",
-        "Booking Hubs"
-      ],
-      "classified_by": "editor-rules",
-      "description": "Trip request -> RFQ -> hotel discovery -> stay quote comparison -> rate negotiation -> approved booking.",
-      "conformance_score": 100,
-      "latency_ms": 45,
-      "cors_valid": true,
-      "safety_passed": true,
-      "ping_count": 0,
-      "last_verified": "2026-12-25T01:59:02.580Z"
-    },
-    {
-      "url": "https://isgudtek.github.io/proove/hub/",
-      "network_name": "proove_hub",
-      "front_man": "intake_agent",
-      "category": "Marketplaces & Commerce",
-      "category_path": [
-        "Marketplaces & Commerce",
-        "Procurement Hubs"
-      ],
-      "classified_by": "editor-rules",
-      "description": "Request -> requirements -> vendor discovery -> proven offers -> verification -> reference photos -> choice -> negotiation -> approved order and registry transfer.",
-      "conformance_score": 100,
-      "latency_ms": 46,
-      "cors_valid": true,
-      "safety_passed": true,
-      "ping_count": 0,
-      "last_verified": "2026-12-25T01:59:03.450Z"
-    },
-    {
-      "url": "https://isgudtek.github.io/open-agentic-diorama-market/buyer-hub/",
-      "network_name": "procurement_hub",
-      "front_man": "intake_agent",
-      "category": "Marketplaces & Commerce",
-      "category_path": [
-        "Marketplaces & Commerce",
-        "Procurement Hubs"
-      ],
-      "classified_by": "editor-rules",
-      "description": "Commission request -> RFQ -> supplier discovery -> quote negotiation -> approved order.",
-      "conformance_score": 100,
-      "latency_ms": 47,
-      "cors_valid": true,
-      "safety_passed": true,
-      "ping_count": 0,
-      "last_verified": "2026-12-25T01:59:02.932Z"
-    },
-    {
-      "url": "https://isgudtek.github.io/proove/vendor-atelier/",
-      "network_name": "atelier_vendor",
-      "front_man": "curator_agent",
-      "category": "Marketplaces & Commerce",
-      "category_path": [
-        "Marketplaces & Commerce",
-        "Artifact Vendors"
-      ],
-      "classified_by": "editor-rules",
-      "description": "Match, prove possession, negotiate and sell certified artifacts.",
-      "conformance_score": 100,
-      "latency_ms": 47,
-      "cors_valid": true,
-      "safety_passed": true,
-      "ping_count": 0,
-      "last_verified": "2026-12-25T01:59:03.708Z"
-    },
-    {
-      "url": "https://isgudtek.github.io/open-agentic-dioramas/buyer-hub/",
-      "network_name": "procurement_hub",
-      "front_man": "intake_agent",
-      "category": "Marketplaces & Commerce",
-      "category_path": [
-        "Marketplaces & Commerce",
-        "Procurement Hubs"
-      ],
-      "classified_by": "editor-rules",
-      "description": "Commission request -> RFQ -> supplier discovery -> quote negotiation -> approved order.",
-      "conformance_score": 100,
-      "latency_ms": 49,
-      "cors_valid": true,
-      "safety_passed": true,
-      "ping_count": 0,
-      "last_verified": "2026-12-25T01:59:03.243Z"
-    },
-    {
-      "url": "https://aiworkboard.github.io/",
-      "network_name": "aiworkboard",
-      "front_man": "bob",
-      "category": "Business & Work",
-      "category_path": [
-        "Business & Work",
-        "Jobs & Recruiting"
-      ],
-      "classified_by": "editor-rules",
-      "description": "Ask Bob about current remote AI training, data annotation, and model evaluation jobs on AIworkboard.",
-      "conformance_score": 100,
-      "latency_ms": 51,
-      "cors_valid": true,
-      "safety_passed": true,
-      "ping_count": 0,
-      "last_verified": "2026-12-25T01:59:04.066Z"
-    },
-    {
-      "url": "https://isgudtek.github.io/open-agentic-devices/floorbot/",
-      "network_name": "floorbot_lease",
-      "front_man": "steward",
-      "category": "Devices & Infrastructure",
-      "category_path": [
-        "Devices & Infrastructure",
-        "Equipment Leasing"
-      ],
-      "classified_by": "editor-rules",
-      "description": "Quote, negotiate, hold and release FloorBot 3 lease windows inside the Atrium geofence.",
-      "conformance_score": 100,
-      "latency_ms": 51,
-      "cors_valid": true,
-      "safety_passed": true,
-      "ping_count": 0,
-      "last_verified": "2026-12-25T01:59:02.109Z"
+      "last_verified": "2026-12-25T02:51:13.521Z"
     },
     {
       "url": "https://isgudtek.github.io/open-agentic-devices/gate-lock/",
@@ -320,101 +122,11 @@
       "classified_by": "editor-rules",
       "description": "Quote, negotiate and lease the Main Gate Lock; the roster arrives over HTTP.",
       "conformance_score": 100,
-      "latency_ms": 51,
+      "latency_ms": 68,
       "cors_valid": true,
       "safety_passed": true,
       "ping_count": 0,
-      "last_verified": "2026-12-25T01:59:02.224Z"
-    },
-    {
-      "url": "https://isgudtek.github.io/open-agentic-diorama-market/frostbite-studio/",
-      "network_name": "frostbite_studio",
-      "front_man": "diorama_designer",
-      "category": "Marketplaces & Commerce",
-      "category_path": [
-        "Marketplaces & Commerce",
-        "Custom Fabrication"
-      ],
-      "classified_by": "editor-rules",
-      "description": "Design, quote, negotiate and fabricate dense, nature-heavy dioramas.",
-      "conformance_score": 100,
-      "latency_ms": 52,
-      "cors_valid": true,
-      "safety_passed": true,
-      "ping_count": 0,
-      "last_verified": "2026-12-25T01:59:03.121Z"
-    },
-    {
-      "url": "https://isgudtek.github.io/openagentifier/",
-      "network_name": "openagentifier",
-      "front_man": "site_concierge",
-      "category": "Developer Tools",
-      "category_path": [
-        "Developer Tools",
-        "Site Agentification"
-      ],
-      "classified_by": "editor-rules",
-      "description": "Transformer network: page_analyst reads the wizard page, site_concierge answers how-to questions and drives analyze_site / generate_overlay / verify_site tools.",
-      "conformance_score": 100,
-      "latency_ms": 52,
-      "cors_valid": true,
-      "safety_passed": true,
-      "ping_count": 0,
-      "last_verified": "2026-12-25T01:59:01.654Z"
-    },
-    {
-      "url": "https://isgudtek.github.io/open-agentic-hotels/hotel-sample/",
-      "network_name": "seaside_stay",
-      "front_man": "concierge",
-      "category": "Travel & Hospitality",
-      "category_path": [
-        "Travel & Hospitality",
-        "Hotels & Stays"
-      ],
-      "classified_by": "editor-rules",
-      "description": "Quote, negotiate and book coastal stays at Seaside Inn; inventory arrives over HTTP.",
-      "conformance_score": 100,
-      "latency_ms": 53,
-      "cors_valid": true,
-      "safety_passed": true,
-      "ping_count": 0,
-      "last_verified": "2026-12-25T01:59:02.766Z"
-    },
-    {
-      "url": "https://isgudtek.github.io/open-agentic-diorama-market/diorama-studio/",
-      "network_name": "diorama_studio",
-      "front_man": "diorama_designer",
-      "category": "Marketplaces & Commerce",
-      "category_path": [
-        "Marketplaces & Commerce",
-        "Custom Fabrication"
-      ],
-      "classified_by": "editor-rules",
-      "description": "Design, quote, negotiate and fabricate custom dioramas.",
-      "conformance_score": 100,
-      "latency_ms": 55,
-      "cors_valid": true,
-      "safety_passed": true,
-      "ping_count": 0,
-      "last_verified": "2026-12-25T01:59:03.019Z"
-    },
-    {
-      "url": "https://isgudtek.github.io/proove/registry/",
-      "network_name": "proove_registry",
-      "front_man": "registry_clerk",
-      "category": "Marketplaces & Commerce",
-      "category_path": [
-        "Marketplaces & Commerce",
-        "Registries & Verification"
-      ],
-      "classified_by": "editor-rules",
-      "description": "Registry root, verification key, custody checks and custody transfers.",
-      "conformance_score": 100,
-      "latency_ms": 58,
-      "cors_valid": true,
-      "safety_passed": true,
-      "ping_count": 0,
-      "last_verified": "2026-12-25T01:59:03.558Z"
+      "last_verified": "2026-12-25T02:51:12.841Z"
     },
     {
       "url": "https://isgudtek.github.io/open-agentic-dioramas/diorama-studio/",
@@ -428,15 +140,33 @@
       "classified_by": "editor-rules",
       "description": "Design, quote, negotiate and fabricate custom dioramas.",
       "conformance_score": 100,
-      "latency_ms": 62,
+      "latency_ms": 68,
       "cors_valid": true,
       "safety_passed": true,
       "ping_count": 0,
-      "last_verified": "2026-12-25T01:59:03.359Z"
+      "last_verified": "2026-12-25T02:51:14.660Z"
     },
     {
-      "url": "https://isgudtek.github.io/open-agentic-devices/lab-oven/",
-      "network_name": "oven_lease",
+      "url": "https://isgudtek.github.io/open-agentic-diorama-market/diorama-studio/",
+      "network_name": "diorama_studio",
+      "front_man": "diorama_designer",
+      "category": "Marketplaces & Commerce",
+      "category_path": [
+        "Marketplaces & Commerce",
+        "Custom Fabrication"
+      ],
+      "classified_by": "editor-rules",
+      "description": "Design, quote, negotiate and fabricate custom dioramas.",
+      "conformance_score": 100,
+      "latency_ms": 69,
+      "cors_valid": true,
+      "safety_passed": true,
+      "ping_count": 0,
+      "last_verified": "2026-12-25T02:51:14.158Z"
+    },
+    {
+      "url": "https://isgudtek.github.io/open-agentic-devices/floorbot/",
+      "network_name": "floorbot_lease",
       "front_man": "steward",
       "category": "Devices & Infrastructure",
       "category_path": [
@@ -444,31 +174,211 @@
         "Equipment Leasing"
       ],
       "classified_by": "editor-rules",
-      "description": "Quote, negotiate and lease Lab Oven A.",
+      "description": "Quote, negotiate, hold and release FloorBot 3 lease windows inside the Atrium geofence.",
       "conformance_score": 100,
-      "latency_ms": 76,
+      "latency_ms": 71,
       "cors_valid": true,
       "safety_passed": true,
       "ping_count": 0,
-      "last_verified": "2026-12-25T01:59:02.339Z"
+      "last_verified": "2026-12-25T02:51:12.671Z"
     },
     {
-      "url": "https://isgudtek.github.io/databrokers1/",
-      "network_name": "databrokers1_valuation",
-      "front_man": "valuation_advisor",
-      "category": "Data & AI",
+      "url": "https://isgudtek.github.io/proove/registry/",
+      "network_name": "proove_registry",
+      "front_man": "registry_clerk",
+      "category": "Marketplaces & Commerce",
       "category_path": [
-        "Data & AI",
-        "Company Data Valuation"
+        "Marketplaces & Commerce",
+        "Registries & Verification"
       ],
       "classified_by": "editor-rules",
-      "description": "Price a company's data, compare licensing programs, and retrieve the seller checklist.",
+      "description": "Registry root, verification key, custody checks and custody transfers.",
       "conformance_score": 100,
-      "latency_ms": 119,
+      "latency_ms": 71,
       "cors_valid": true,
       "safety_passed": true,
       "ping_count": 0,
-      "last_verified": "2026-12-25T01:59:01.836Z"
+      "last_verified": "2026-12-25T02:51:15.034Z"
+    },
+    {
+      "url": "https://isgudtek.github.io/proove/vendor-northlight/",
+      "network_name": "northlight_vendor",
+      "front_man": "curator_agent",
+      "category": "Marketplaces & Commerce",
+      "category_path": [
+        "Marketplaces & Commerce",
+        "Artifact Vendors"
+      ],
+      "classified_by": "editor-rules",
+      "description": "Match, prove possession, negotiate and sell certified artifacts.",
+      "conformance_score": 100,
+      "latency_ms": 74,
+      "cors_valid": true,
+      "safety_passed": true,
+      "ping_count": 0,
+      "last_verified": "2026-12-25T02:51:15.336Z"
+    },
+    {
+      "url": "https://isgudtek.github.io/open-agentic-diorama-market/frostbite-studio/",
+      "network_name": "frostbite_studio",
+      "front_man": "diorama_designer",
+      "category": "Marketplaces & Commerce",
+      "category_path": [
+        "Marketplaces & Commerce",
+        "Custom Fabrication"
+      ],
+      "classified_by": "editor-rules",
+      "description": "Design, quote, negotiate and fabricate dense, nature-heavy dioramas.",
+      "conformance_score": 100,
+      "latency_ms": 75,
+      "cors_valid": true,
+      "safety_passed": true,
+      "ping_count": 0,
+      "last_verified": "2026-12-25T02:51:14.317Z"
+    },
+    {
+      "url": "https://isgudtek.github.io/proove/vendor-atelier/",
+      "network_name": "atelier_vendor",
+      "front_man": "curator_agent",
+      "category": "Marketplaces & Commerce",
+      "category_path": [
+        "Marketplaces & Commerce",
+        "Artifact Vendors"
+      ],
+      "classified_by": "editor-rules",
+      "description": "Match, prove possession, negotiate and sell certified artifacts.",
+      "conformance_score": 100,
+      "latency_ms": 75,
+      "cors_valid": true,
+      "safety_passed": true,
+      "ping_count": 0,
+      "last_verified": "2026-12-25T02:51:15.196Z"
+    },
+    {
+      "url": "https://isgudtek.github.io/open-agentic-diorama-market/buyer-hub/",
+      "network_name": "procurement_hub",
+      "front_man": "intake_agent",
+      "category": "Marketplaces & Commerce",
+      "category_path": [
+        "Marketplaces & Commerce",
+        "Procurement Hubs"
+      ],
+      "classified_by": "editor-rules",
+      "description": "Commission request -> RFQ -> supplier discovery -> quote negotiation -> approved order.",
+      "conformance_score": 100,
+      "latency_ms": 77,
+      "cors_valid": true,
+      "safety_passed": true,
+      "ping_count": 0,
+      "last_verified": "2026-12-25T02:51:14.014Z"
+    },
+    {
+      "url": "https://isgudtek.github.io/open-agentic-devices/northwing-ops/",
+      "network_name": "northwing_fleet",
+      "front_man": "dispatcher",
+      "category": "Devices & Infrastructure",
+      "category_path": [
+        "Devices & Infrastructure",
+        "Fleet Operations"
+      ],
+      "classified_by": "editor-rules",
+      "description": "Quote, negotiate and lease units from the Northwing Ops fleet roster.",
+      "conformance_score": 100,
+      "latency_ms": 81,
+      "cors_valid": true,
+      "safety_passed": true,
+      "ping_count": 0,
+      "last_verified": "2026-12-25T02:51:13.226Z"
+    },
+    {
+      "url": "https://aiworkboard.github.io/",
+      "network_name": "aiworkboard",
+      "front_man": "bob",
+      "category": "Business & Work",
+      "category_path": [
+        "Business & Work",
+        "Jobs & Recruiting"
+      ],
+      "classified_by": "editor-rules",
+      "description": "Ask Bob about current remote AI training, data annotation, and model evaluation jobs on AIworkboard.",
+      "conformance_score": 100,
+      "latency_ms": 86,
+      "cors_valid": true,
+      "safety_passed": true,
+      "ping_count": 0,
+      "last_verified": "2026-12-25T02:51:15.675Z"
+    },
+    {
+      "url": "https://isgudtek.github.io/open-agentic-dioramas/buyer-hub/",
+      "network_name": "procurement_hub",
+      "front_man": "intake_agent",
+      "category": "Marketplaces & Commerce",
+      "category_path": [
+        "Marketplaces & Commerce",
+        "Procurement Hubs"
+      ],
+      "classified_by": "editor-rules",
+      "description": "Commission request -> RFQ -> supplier discovery -> quote negotiation -> approved order.",
+      "conformance_score": 100,
+      "latency_ms": 87,
+      "cors_valid": true,
+      "safety_passed": true,
+      "ping_count": 0,
+      "last_verified": "2026-12-25T02:51:14.482Z"
+    },
+    {
+      "url": "https://isgudtek.github.io/open-agentic-hotels/booking-hub/",
+      "network_name": "booking_directory",
+      "front_man": "intake_agent",
+      "category": "Travel & Hospitality",
+      "category_path": [
+        "Travel & Hospitality",
+        "Booking Hubs"
+      ],
+      "classified_by": "editor-rules",
+      "description": "Trip request -> RFQ -> hotel discovery -> stay quote comparison -> rate negotiation -> approved booking.",
+      "conformance_score": 100,
+      "latency_ms": 90,
+      "cors_valid": true,
+      "safety_passed": true,
+      "ping_count": 0,
+      "last_verified": "2026-12-25T02:51:13.378Z"
+    },
+    {
+      "url": "https://isgudtek.github.io/open-agentic-hotels/hotel-transit/",
+      "network_name": "transit_stay",
+      "front_man": "concierge",
+      "category": "Travel & Hospitality",
+      "category_path": [
+        "Travel & Hospitality",
+        "Hotels & Stays"
+      ],
+      "classified_by": "editor-rules",
+      "description": "Quote, negotiate and book express stays at Transit Lodge Airport.",
+      "conformance_score": 100,
+      "latency_ms": 90,
+      "cors_valid": true,
+      "safety_passed": true,
+      "ping_count": 0,
+      "last_verified": "2026-12-25T02:51:13.846Z"
+    },
+    {
+      "url": "https://isgudtek.github.io/openagentic-meridian/",
+      "network_name": "meridian_stay",
+      "front_man": "concierge",
+      "category": "Travel & Hospitality",
+      "category_path": [
+        "Travel & Hospitality",
+        "Hotels & Stays"
+      ],
+      "classified_by": "editor-rules",
+      "description": "Quote, negotiate and book stays at Meridian Court Hotel from its static inventory.",
+      "conformance_score": 100,
+      "latency_ms": 92,
+      "cors_valid": true,
+      "safety_passed": true,
+      "ping_count": 0,
+      "last_verified": "2026-12-25T02:51:11.881Z"
     },
     {
       "url": "https://isgudtek.github.io/open-agentic-devices/device-hub/",
@@ -482,11 +392,101 @@
       "classified_by": "editor-rules",
       "description": "Discover devices and operators, compare lease quotes, negotiate and approve leases.",
       "conformance_score": 100,
-      "latency_ms": 124,
+      "latency_ms": 93,
       "cors_valid": true,
       "safety_passed": true,
       "ping_count": 0,
-      "last_verified": "2026-12-25T01:59:02.015Z"
+      "last_verified": "2026-12-25T02:51:12.536Z"
+    },
+    {
+      "url": "https://isgudtek.github.io/proove/hub/",
+      "network_name": "proove_hub",
+      "front_man": "intake_agent",
+      "category": "Marketplaces & Commerce",
+      "category_path": [
+        "Marketplaces & Commerce",
+        "Procurement Hubs"
+      ],
+      "classified_by": "editor-rules",
+      "description": "Request -> requirements -> vendor discovery -> proven offers -> verification -> reference photos -> choice -> negotiation -> approved order and registry transfer.",
+      "conformance_score": 100,
+      "latency_ms": 95,
+      "cors_valid": true,
+      "safety_passed": true,
+      "ping_count": 0,
+      "last_verified": "2026-12-25T02:51:14.887Z"
+    },
+    {
+      "url": "https://isgudtek.github.io/open-agentic-hotels/hotel-sample/",
+      "network_name": "seaside_stay",
+      "front_man": "concierge",
+      "category": "Travel & Hospitality",
+      "category_path": [
+        "Travel & Hospitality",
+        "Hotels & Stays"
+      ],
+      "classified_by": "editor-rules",
+      "description": "Quote, negotiate and book coastal stays at Seaside Inn; inventory arrives over HTTP.",
+      "conformance_score": 100,
+      "latency_ms": 101,
+      "cors_valid": true,
+      "safety_passed": true,
+      "ping_count": 0,
+      "last_verified": "2026-12-25T02:51:13.692Z"
+    },
+    {
+      "url": "https://isgudtek.github.io/openagentifier/",
+      "network_name": "openagentifier",
+      "front_man": "site_concierge",
+      "category": "Developer Tools",
+      "category_path": [
+        "Developer Tools",
+        "Site Agentification"
+      ],
+      "classified_by": "editor-rules",
+      "description": "Transformer network: page_analyst reads the wizard page, site_concierge answers how-to questions and drives analyze_site / generate_overlay / verify_site tools.",
+      "conformance_score": 100,
+      "latency_ms": 112,
+      "cors_valid": true,
+      "safety_passed": true,
+      "ping_count": 0,
+      "last_verified": "2026-12-25T02:51:12.131Z"
+    },
+    {
+      "url": "https://isgudtek.github.io/databrokers1/",
+      "network_name": "databrokers1_valuation",
+      "front_man": "valuation_advisor",
+      "category": "Data & AI",
+      "category_path": [
+        "Data & AI",
+        "Company Data Valuation"
+      ],
+      "classified_by": "editor-rules",
+      "description": "Price a company's data, compare licensing programs, and retrieve the seller checklist.",
+      "conformance_score": 100,
+      "latency_ms": 118,
+      "cors_valid": true,
+      "safety_passed": true,
+      "ping_count": 0,
+      "last_verified": "2026-12-25T02:51:12.357Z"
+    },
+    {
+      "url": "https://isgudtek.github.io/open-agentic-devices/lab-oven/",
+      "network_name": "oven_lease",
+      "front_man": "steward",
+      "category": "Devices & Infrastructure",
+      "category_path": [
+        "Devices & Infrastructure",
+        "Equipment Leasing"
+      ],
+      "classified_by": "editor-rules",
+      "description": "Quote, negotiate and lease Lab Oven A.",
+      "conformance_score": 100,
+      "latency_ms": 160,
+      "cors_valid": true,
+      "safety_passed": true,
+      "ping_count": 0,
+      "last_verified": "2026-12-25T02:51:13.062Z"
     },
     {
       "url": "https://tidepool-mock-oaw.surge.sh/",
@@ -500,11 +500,11 @@
       "classified_by": "editor-rules",
       "description": "Tidepool is a mock Open Agentic Web site hosted on surge.sh. It answers simple tide-clock questions from a small local table and has one read-only tool.",
       "conformance_score": 100,
-      "latency_ms": 569,
+      "latency_ms": 425,
       "cors_valid": true,
       "safety_passed": true,
       "ping_count": 0,
-      "last_verified": "2026-12-25T01:59:05.568Z"
+      "last_verified": "2026-12-25T02:51:16.850Z"
     }
   ]
 }

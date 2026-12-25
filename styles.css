@@ -657,6 +657,7 @@ a:hover { color: var(--hover); }
 }
 .concierge-panel[hidden] { display: none; }
 .concierge-panel .box-title { padding: 6px 8px 6px 10px; }
+.concierge-panel .ns-title { display: none; }
 .concierge-panel .box-body { overflow-y: auto; padding: 8px; }
 .concierge-close {
   flex: none;
@@ -690,6 +691,7 @@ a:hover { color: var(--hover); }
   text-align: center;
   text-decoration: none;
 }
+.enroll-btn:visited { color: #ffffff; }
 .enroll-btn:hover, .enroll-btn:focus-visible { background: var(--navy-mid); color: #ffffff; text-decoration: none; }
 .join-note { margin-bottom: 2px; }
 .join-more { margin-top: 8px; }

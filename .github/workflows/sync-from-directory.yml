@@ -1,0 +1,38 @@
+name: Sync directory site from oaw-directory
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-root-site
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out root Pages repository
+        uses: actions/checkout@v4
+
+      - name: Sync site files from oawmoz/oaw-directory
+        run: |
+          set -euo pipefail
+          src=$(mktemp -d)
+          git clone --depth 1 --branch main https://github.com/oawmoz/oaw-directory.git "$src/repo"
+          mkdir -p "$src/site"
+          git -C "$src/repo" archive HEAD -- . ':(exclude).github' ':(exclude)video' | tar -x -C "$src/site"
+          rsync -a --delete --exclude .git --exclude .github "$src/site/" ./
+          git add -A
+          if git diff --cached --quiet; then
+            echo "root site already current"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: sync directory site from oawmoz/oaw-directory"
+          git push origin HEAD:main
